@@ -7,9 +7,9 @@ Chaque membre complète sa partie chaque semaine (sprints d'une semaine).
 ### Semaines 45 à 48 — Du 03/11 au 26/11
 
 #### Yassine Iben-brahim
-- **Réalisé :**
-- **Bloqué sur :**
-- **Lien ou trace (commits, PR, tickets Jira) :**
+- **Réalisé :** Architecture de base de notre application et développement des scénarios pour les cas d'usages (flux) et une Rencontre avec Karim pour explorer le code open source de DISARM et discuter de son intégration dans notre projet.
+- **Bloqué sur :** RAS.
+- **Lien ou trace (commits, PR, tickets Jira) :** https://projet-integrateur-mars.atlassian.net/jira/software/projects/SCRUM/boards/1?filter=&groupBy=none&selectedIssue=SCRUM-31
 
 #### Erwan Derrien
 - **Réalisé : Rencontre avec Titouan pour la planifcation de l'architecture logicielle de l'application. Concrétisation des buts de l'application.
