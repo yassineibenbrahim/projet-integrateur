@@ -30,9 +30,9 @@ Préparation de la présentation orale pour le Jalon 1 en anglais.
 - **Lien ou trace (commits, PR, tickets Jira) :**
 
 #### Nawfal El-hammadi
-- **Réalisé :**
-- **Bloqué sur :**
-- **Lien ou trace (commits, PR, tickets Jira) :**
+- **Réalisé :** J’ai travaillé sur ma partie : l’écoconception, le RGPD, l’AI Act et les sources de données. J’ai préparé le contenu des slides et étudié comment appliquer les critères RGESN 9.2 et 9.4 et suivre la consommation des traitements avec CodeCarbon. J’ai aussi repéré les points à confirmer avec les encadrants, surtout la base légale et l’application éventuelle de l’exclusion recherche.
+- **Bloqué sur :** Aucun blocage particulier pour le jalon 1.
+- **Lien ou trace (commits, PR, tickets Jira) :** [SCRUM-21](https://projet-integrateur-mars.atlassian.net/browse/SCRUM-21) · [Diaporama](https://www.canva.com/design/DAHb8wTkN4Q/edit)
 
 #### Titouan Mathieu
 - **Réalisé :**
