@@ -81,3 +81,8 @@ Synthèse POC / MVP.
 | Core | Engagé |
 | Extended | Optionnel |
 | Stretch | Optionnel |
+
+## Organisation du travail
+
+- **Sprints de deux semaines**, planifiés dans le backlog Jira.
+- **Réunion d'équipe hebdomadaire** : avancement, blocages, tâches de la semaine suivante.
