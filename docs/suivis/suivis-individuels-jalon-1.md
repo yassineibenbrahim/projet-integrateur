@@ -1,6 +1,6 @@
 # Suivis individuels
 
-Chaque membre complète sa partie chaque semaine (sprints d'une semaine).
+Chaque membre complète sa partie chaque semaine, avant la réunion d'équipe hebdomadaire (sprints de deux semaines).
 
 ## Modèle de semaine (à dupliquer)
 
