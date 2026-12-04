@@ -1,0 +1,17 @@
+# Full stack in containers, as close as possible to the deployed setup.
+# Usage: docker compose up --build   ->  http://localhost:8080
+services:
+  api:
+    build: ./api
+    environment:
+      MARS_ENVIRONMENT: local-docker
+    ports:
+      - "8000:8000"
+
+  web:
+    build: ./frontend
+    depends_on:
+      api:
+        condition: service_healthy
+    ports:
+      - "8080:80"

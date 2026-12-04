@@ -1,0 +1,30 @@
+# Techniques DISARM observables sur le texte d'un message, ou sur la répétition
+# dans le fichier. Les identifiants viennent de la traduction VIGINUM.
+# T0090, T0090.004, T0092 et T0129.005 ne sont pas ici : un CSV de textes
+# ne montre ni un faux compte, ni un réseau, ni un canal chiffré.
+
+text:
+  - id: T0009
+    name: "Créer de faux experts"
+    patterns:
+      - regex: 'faux experts?|pseudo-experts?|expert autoproclam'
+        weight: 0.85
+  - id: T0045
+    name: "Utiliser des faux experts"
+    patterns:
+      - regex: 'psychologue reconnu|expert reconnu|c.est scientifique'
+        weight: 0.8
+      - regex: '\b(dr|docteur)\.?\s+[a-zà-ÿ]'
+        weight: 0.72
+  - id: T0022.001
+    name: "Amplifier des théories conspirationnistes existantes"
+    patterns:
+      - regex: 'complot|on nous cache|th[eé]orie du complot|ils nous mentent'
+        weight: 0.8
+  - id: T0135.004
+    name: "Polariser"
+    patterns:
+      - regex: 'eux contre nous|deux camps|guerre des sexes'
+        weight: 0.82
+      - regex: 'soit tu .{0,40} soit'
+        weight: 0.75
