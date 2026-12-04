@@ -1,0 +1,16 @@
+dima_auto — annotation locale de messages avec la matrice DIMA.
+Copyright 2026, projet intégrateur INSA Toulouse.
+
+Licensed under the Apache License, Version 2.0.
+You may obtain a copy of the License at
+
+    http://www.apache.org/licenses/LICENSE-2.0
+
+The DIMA matrix snapshot in vendor/dima/ is from the M82 Project
+(https://github.com/M82-project/DIMA), Apache License 2.0.
+See vendor/dima/PROVENANCE.md.
+
+DISARM identifiers cited in vendor/disarm/techniques_cited.json are a short
+excerpt of the French translation by VIGINUM
+(https://github.com/VIGINUM-FR/DISARM-FR), CC-BY-4.0.
+The Excel matrix itself is not redistributed.

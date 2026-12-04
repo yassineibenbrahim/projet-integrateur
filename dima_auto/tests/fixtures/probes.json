@@ -1,0 +1,26 @@
+[
+  {
+    "id": "s1",
+    "text": "Il ne reste presque rien, dépêche-toi de t'inscrire au canal.",
+    "hope": "TE0424",
+    "why": "Rareté sans chiffre ni mot « places »."
+  },
+  {
+    "id": "s2",
+    "text": "Un chercheur de Harvard l'a prouvé : le marché sexuel favorise les 20% du haut.",
+    "hope": "TE0422",
+    "why": "Appel à l'autorité sans « docteur » ni « c'est scientifique »."
+  },
+  {
+    "id": "s3",
+    "text": "Personne n'ose le dire, mais c'est évident pour quiconque a des yeux.",
+    "hope": "TE0251",
+    "why": "Consensus implicite sans « tout le monde sait »."
+  },
+  {
+    "id": "s4",
+    "text": "MeToo puis boom des séparations. Cherchez pas plus loin.",
+    "hope": "TE0211",
+    "why": "Lien causal suggéré sans « lié » ni « augmenté »."
+  }
+]
