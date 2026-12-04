@@ -1,0 +1,130 @@
+{
+  "title": "Jeu fictif",
+  "date": "2026",
+  "notes": "Messages rédigés pour le test, pas un forum réel. Détection automatique, à relire par un humain. Chaque technique retenue cite un passage et une confiance. DIMA décrit des procédés (rareté, autorité, suggestion…), pas des idéologies. Matrice : M82 Project, Apache-2.0, commit 4e07551789553334a6c65f82daef56334efd9fbe. Les étiquettes hors DIMA ne font pas partie du rapport Navigator.",
+  "generated_at": "2026-12-01T14:46:56+00:00",
+  "techniques": [
+    {
+      "id": "TE0132",
+      "name": "Biais de négativité",
+      "phase": "DETECT",
+      "tactic_id": "TA0013",
+      "tactic_name": "Information clivante",
+      "description": "Tactique qui exploite la tendance à accorder plus d'attention et de poids aux expériences négatives qu'aux positives.",
+      "sections": [],
+      "observation": "Message 6 (confiance 0.76) : « La société déteste les hommes. » [indices : La société déteste]"
+    },
+    {
+      "id": "TE0211",
+      "name": "Biais de corrélation illusoire",
+      "phase": "INFORM",
+      "tactic_id": "TA0021",
+      "tactic_name": "Création d'un motif",
+      "description": "Le biais de corrélation illusoire est un biais cognitif qui consiste à imaginer un lien entre deux évènements ou deux types d'évènements alors qu'il n'y en a pas ou à exagérer ce lien. Autres formulations possibles : biais de fausse corrélation ou biais de corrélation trompeuse.",
+      "sections": [],
+      "observation": "Message 4 (confiance 0.90) : « Évidemment que c'est lié, il suffit de regarder les chiffres. » [indices : Évidemment que c'est lié, il suffit de regarder les chiffres, Après #MeToo, le nombre de divorces a augmenté. Évidemment que c'est lié]"
+    },
+    {
+      "id": "TE0231",
+      "name": "Biais d'homogénéité",
+      "phase": "INFORM",
+      "tactic_id": "TA0023",
+      "tactic_name": "Supériorité familière",
+      "description": "Ce biais nous pousse à croire que les individus d'un groupe auquel nous n'appartenons pas sont tous semblables, tandis que nous percevons plus de diversité dans notre propre groupe.",
+      "sections": [],
+      "observation": "Message 2 (confiance 0.76) : « Le Dr Martin, psychologue reconnu, l'a dit : les femmes ne cherchent que le statut. » [indices : les femmes ne cherchent que]\nMessage 3 (confiance 0.78) : « Tout le monde sait déjà que les femmes d'aujourd'hui ne veulent plus s'engager. » [indices : les femmes d'aujourd'hui]\nMessage 6 (confiance 0.82) : « Les tribunaux donnent toujours raison aux femmes. » [indices : toujours raison aux femmes]"
+    },
+    {
+      "id": "TE0251",
+      "name": "Effet de faux consensus",
+      "phase": "INFORM",
+      "tactic_id": "TA0025",
+      "tactic_name": "Auto-référence",
+      "description": "L'effet de consensus fallacieux, également connu sous le nom de biais de consensus, est un préjugé cognitif omniprésent qui amène les gens à « voir leurs propres choix comportementaux et jugements comme relativement communs et appropriés aux circonstances existantes ». En d'autres termes, ils supposent que leurs qualités personnelles, leurs caractéristiques, leurs croyances et leurs actions sont relativement répandues par la population générale. Ce faux consensus est important car il augmente l'estime de soi (effet de confiance). Il peut être dérivé d'un désir de se conformer et d'être aimé par d'autres dans un environnement social. [source](https://en.wikipedia.org/wiki/False_consensus_effect)",
+      "sections": [],
+      "observation": "Message 3 (confiance 0.88) : « Tout le monde sait déjà que les femmes d'aujourd'hui ne veulent plus s'engager. » [indices : Tout le monde sait]"
+    },
+    {
+      "id": "TE0321",
+      "name": "Stéréotype implicite",
+      "phase": "MEMORISE",
+      "tactic_id": "TA0032",
+      "tactic_name": "Renforcement pré-existant",
+      "description": "Le stéréotype implicite désigne des associations automatiques et inconscientes entre des groupes sociaux et des traits ou comportements spécifiques. Ces biais influencent nos jugements et interactions, souvent sans que nous en soyons conscients, et peuvent perpétuer des inégalités. [source](https://en.wikipedia.org/wiki/Implicit_stereotype)",
+      "sections": [],
+      "observation": "Message 2 (confiance 0.78) : « Le Dr Martin, psychologue reconnu, l'a dit : les femmes ne cherchent que le statut. » [indices : les femmes ne ]\nMessage 3 (confiance 0.78) : « Tout le monde sait déjà que les femmes d'aujourd'hui ne veulent plus s'engager. » [indices : les femmes d'aujourd]\nMessage 5 (confiance 0.90) : « Les hommes alpha obtiennent toujours ce qu'ils veulent. » [indices : hommes alpha, bêta]"
+    },
+    {
+      "id": "TE0422",
+      "name": "biais d'autorité",
+      "phase": "ACT",
+      "tactic_id": "TA0042",
+      "tactic_name": "Renforcement escalatoire",
+      "description": "Tendance à accorder plus de crédibilité ou à suivre les directives de personnes perçues comme étant en position d'autorité, même quand ces directives sont questionnables.",
+      "sections": [
+        {
+          "title": "Exemples",
+          "items": [
+            "\"Les experts recommandent...\"",
+            "\"Selon les autorités...\"",
+            "\"Des spécialistes renommés affirment...\""
+          ]
+        },
+        {
+          "title": "Références",
+          "items": [
+            "Expérience de Milgram (1963)",
+            "Principe d'autorité de Cialdini"
+          ]
+        }
+      ],
+      "observation": "Message 2 (confiance 0.90) : « Le Dr Martin, psychologue reconnu, l'a dit : les femmes ne cherchent que le statut. » [indices : Dr M, psychologue reconnu, C'est scientifique]"
+    },
+    {
+      "id": "TE0424",
+      "name": "Biais de rareté",
+      "phase": "ACT",
+      "tactic_id": "TA0042",
+      "tactic_name": "Renforcement escalatoire",
+      "description": "Valorisation accrue d'une opportunité ou d'un objet perçu comme rare, limité ou difficile à obtenir. La perception de rareté crée un sentiment d'urgence et pousse à l'action immédiate.",
+      "sections": [
+        {
+          "title": "Exemples",
+          "items": [
+            "\"Stock limité : plus que 3 articles disponibles\"",
+            "\"Offre valable pour les 50 premiers clients\"",
+            "\"Édition limitée numérotée\"",
+            "\"Tant que les stocks durent\"",
+            "\"Accès exclusif réservé aux membres\""
+          ]
+        },
+        {
+          "title": "Fondements psychologiques",
+          "items": [
+            "Principe de rareté de Cialdini (1984)",
+            "Théorie de la réactance psychologique (Brehm, 1966)",
+            "Aversion aux pertes (Kahneman & Tversky)"
+          ]
+        },
+        {
+          "title": "Références",
+          "items": [
+            "Cialdini, R. B. (2006). *Influence: The Psychology of Persuasion*",
+            "Worchel, S., Lee, J., & Adewole, A. (1975). \"Effects of supply and demand on ratings of object value\"",
+            "Lynn, M. (1991). \"Scarcity effects on value: A quantitative review\""
+          ]
+        },
+        {
+          "title": "Contextes fréquents",
+          "items": [
+            "Marketing et e-commerce",
+            "Collecte de fonds",
+            "Propagande politique (\"dernière chance de sauver...\")",
+            "Manipulation sectaire (\"accès limité à la connaissance\")"
+          ]
+        }
+      ],
+      "observation": "Message 1 (confiance 0.90) : « Plus que 3 places dans mon groupe privé, rejoins-nous avant que ça ferme, après il sera trop tard. » [indices : Plus que 3, 3 places, groupe privé, avant que ça ferme, trop tard]"
+    }
+  ]
+}

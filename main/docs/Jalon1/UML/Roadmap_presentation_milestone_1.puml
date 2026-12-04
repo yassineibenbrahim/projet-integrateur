@@ -1,0 +1,102 @@
+@startuml roadmap-presentation-milestone-1
+!include <tupadr3/font-awesome-5/file_csv>
+!include <tupadr3/font-awesome-5/user_secret>
+!include <tupadr3/font-awesome-5/search>
+!include <tupadr3/font-awesome-5/smile>
+!include <tupadr3/font-awesome-5/tags>
+!include <tupadr3/font-awesome-5/sort_amount_down>
+!include <tupadr3/font-awesome-5/chart_bar>
+!include <tupadr3/font-awesome-5/youtube>
+!include <tupadr3/font-awesome-5/filter>
+!include <tupadr3/font-awesome-5/user_check>
+!include <tupadr3/font-awesome-5/project_diagram>
+!include <tupadr3/font-awesome-5/globe>
+!include <tupadr3/font-awesome-5/history>
+!include <tupadr3/font-awesome-5/book>
+!include <tupadr3/font-awesome-5/robot>
+!include <tupadr3/font-awesome-5/bullseye>
+!include <tupadr3/font-awesome-5/check_circle>
+!include <tupadr3/font-awesome-5/sitemap>
+!include <tupadr3/font-awesome-5/code_branch>
+!include <tupadr3/font-awesome-5/laptop_code>
+!include <tupadr3/font-awesome-5/file_alt>
+!include <tupadr3/font-awesome-5/users>
+!include <tupadr3/font-awesome-5/sync_alt>
+!include <tupadr3/font-awesome-5/microphone>
+!include <tupadr3/font-awesome-5/cloud_upload_alt>
+
+title MARS — Roadmap by milestone
+
+skinparam shadowing false
+skinparam defaultFontSize 22
+skinparam titleFontSize 36
+skinparam arrowThickness 3
+skinparam arrowColor #5B6B80
+skinparam arrowFontSize 20
+skinparam nodesep 40
+skinparam ranksep 50
+skinparam defaultTextAlignment left
+skinparam rectangleRoundCorner 20
+skinparam rectangle {
+    BorderThickness 3
+}
+skinparam rectangle<<cadence>> {
+    BackgroundColor #ECEFF1
+    BorderColor #5B6B80
+}
+skinparam rectangle<<done>> {
+    BackgroundColor #E0E0E0
+    BorderColor #616161
+}
+skinparam rectangle<<next>> {
+    BackgroundColor #E3F2FD
+    BorderColor #1565C0
+}
+skinparam rectangle<<later>> {
+    BackgroundColor #E8F5E9
+    BorderColor #2E7D32
+}
+skinparam rectangle<<final>> {
+    BackgroundColor #FFF3E0
+    BorderColor #E65100
+}
+skinparam rectangle<<optional>> {
+    BackgroundColor #F3E5F5
+    BorderColor #7B1FA2
+    BorderStyle dashed
+}
+skinparam rectangle<<goal>> {
+    BackgroundColor #263238
+    BorderColor #263238
+    FontColor #FFFFFF
+}
+hide stereotype
+
+rectangle "<size:28>**How we work**</size>\n<$sync_alt>  **2-week sprints** (Jira backlog)\n<$users>  **Weekly team meeting**: progress, blockers, next tasks" as cadence <<cadence>>
+
+rectangle "<size:34><color:#616161>**Milestone 1**</color></size>   <back:#616161><color:#FFFFFF> DONE </color></back>\n<size:20><color:#616161>26 Nov. 2026 · scoping oral</color></size>\n\n<$sitemap>  Architecture validated (UML)\n<$code_branch>  Repository structured\n<$check_circle>  Jira backlog + team organisation" as m1 <<done>>
+
+rectangle "<size:34><color:#1565C0>**Milestone 2**</color></size>   <back:#1565C0><color:#FFFFFF> NEXT </color></back>\n<size:20><color:#1565C0>Week 50 (7–13 Dec. 2026) · detailed design doc</color></size>\n\n<$laptop_code>  Base app structure running locally\n<$file_csv>  Upload a corpus (CSV: transcripts, comments)\n<$user_secret>  Preprocessing + pseudonymisation\n<$tags>  One CSV processed with DIMA / DISARM" as m2 <<next>>
+
+rectangle "<size:34><color:#2E7D32>**Milestone 3**</color></size>\n<size:20><color:#2E7D32>7 Jan. 2027 · 5-page progress report</color></size>\n\n<size:22>**Close to the MVP (local)**</size>\n<$search>  Strong signals (lexicon)\n<$smile>  Weak signals (emojis)\n<$chart_bar>  Graded score + explanatory terms\n<$sort_amount_down>  Sort by severity / date, lexical stats" as m3 <<later>>
+
+rectangle "<size:34><color:#2E7D32>**Milestone 4**</color></size>\n<size:20><color:#2E7D32>Week 2 (Jan. 2027) · POC / MVP summary</color></size>\n\n<$cloud_upload_alt>  **MVP deployed on OpenStack**\n<size:22>First features after the MVP, if possible:</size>\n<$youtube>  Targeted YouTube collection (no names)\n<$tags>  Source · date · type · theme · score\n<$filter>  Sort by theme (defined with supervisors)" as m4 <<later>>
+
+rectangle "<size:34><color:#E65100>**Final report & defense**</color></size>\n<size:20><color:#E65100>Report 25 Jan. · defense 28 Jan. 2027</color></size>\n\n<$user_check>  Learns from researchers' corrections\n<$chart_bar>  Labelled data + chart summary\n<$file_alt>  Final report\n<$microphone>  Oral defense (English)" as final <<final>>
+
+rectangle "<size:30><color:#7B1FA2>**If time allows**</color></size>   <back:#7B1FA2><color:#FFFFFF> OPTIONAL </color></back>\n\n<$project_diagram>  Map of groups and their interactions\n<$globe>  Multi-platform collection\n<$book>  Updating the coded lexicons\n<$history>  Tracking over time: how a trend starts\n<$robot>  LLM-assisted risk spotting (human decides)" as opt <<optional>>
+
+rectangle "<$bullseye{scale=1.4}>   <size:30>**Research goal:**</size>  <size:26>help researchers identify online trends</size>\n<size:26>that lead to real-world harm, and trace how they started online</size>" as goal <<goal>>
+
+cadence -[hidden]down- m1
+m1 -right-> m2 : 1 sprint
+m2 -right-> m3 : 2 sprints
+m3 -[hidden]down- m4
+m3 --> m4
+m4 -left-> final
+m4 -[hidden]down- opt
+final -[hidden]down- goal
+final ..> opt
+opt ..> goal
+
+@enduml

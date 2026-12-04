@@ -1,0 +1,2 @@
+[console_scripts]
+mars-collect = mars_collect.cli:main

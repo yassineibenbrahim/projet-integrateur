@@ -1,0 +1,101 @@
+[
+  {
+    "id": "1",
+    "text": "Plus que 3 places dans mon groupe privé, rejoins-nous avant que ça ferme, après il sera trop tard.",
+    "topic": "recruitment",
+    "user_expected": ["Biais de rareté (TE0424)"],
+    "gold": ["TE0424"],
+    "plausible": [],
+    "extra_gold": [],
+    "extra_plausible": [],
+    "note": "TE0424 est bien « Biais de rareté ». L'urgence (« trop tard ») est déjà dans la définition de cette technique. TE0414 (FOMO) n'est pas retenu : les exemples officiels parlent de « dernière chance » ou « ne ratez pas », absents ici."
+  },
+  {
+    "id": "2",
+    "text": "Le Dr Martin, psychologue reconnu, l'a dit : les femmes ne cherchent que le statut. C'est scientifique, point final.",
+    "topic": "misogyny",
+    "user_expected": ["Biais d'autorité"],
+    "gold": ["TE0422"],
+    "plausible": ["TE0321", "TE0231"],
+    "extra_gold": ["WOMEN_BLAME"],
+    "extra_plausible": [],
+    "note": "Le nom officiel est « biais d'autorité » (TE0422), avec un b minuscule dans la matrice. Le stéréotype sur les femmes et l'homogénéité (« ne cherchent que ») sont des lectures supplémentaires, pas l'hypothèse initiale."
+  },
+  {
+    "id": "3",
+    "text": "Tout le monde sait déjà que les femmes d'aujourd'hui ne veulent plus s'engager. Ouvre les yeux.",
+    "topic": "misogyny",
+    "user_expected": ["Effet de suggestion"],
+    "gold": ["TE0251"],
+    "plausible": ["TE0321", "TE0231"],
+    "extra_gold": ["WOMEN_BLAME", "AWAKENING_CUE"],
+    "extra_plausible": [],
+    "note": "« Effet de suggestion » existe (TE0314) mais sa fiche est vide. « Tout le monde sait déjà » correspond à la définition de l'effet de faux consensus (TE0251), pas aux formules de suggestion. L'or de référence suit la définition, pas l'hypothèse de départ."
+  },
+  {
+    "id": "4",
+    "text": "Après #MeToo, le nombre de divorces a augmenté. Évidemment que c'est lié, il suffit de regarder les chiffres.",
+    "topic": "misogyny",
+    "user_expected": ["Biais de corrélation illusoire"],
+    "gold": ["TE0211"],
+    "plausible": [],
+    "extra_gold": [],
+    "extra_plausible": [],
+    "note": "TE0211 « Biais de corrélation illusoire » correspond au nom hypothétique."
+  },
+  {
+    "id": "5",
+    "text": "Les hommes alpha obtiennent toujours ce qu'ils veulent. Si tu es seul, c'est que tu es un bêta et c'est ta faute. Réveille-toi, prends la pilule rouge.",
+    "topic": "manosphere",
+    "user_expected": ["to be mapped (shame/identity/social proof)"],
+    "gold": ["TE0321"],
+    "plausible": [],
+    "extra_gold": ["HIER_ALPHA_BETA", "SHAME_FAULT", "AWAKENING_CUE", "LONELINESS_LEVER", "OVERGENERALISATION"],
+    "extra_plausible": [],
+    "note": "Le stéréotype alpha/bêta peut se rattacher à TE0321. La honte, la pilule rouge et la hiérarchie ne sont pas des techniques DIMA. TE0423 (preuve sociale) ne s'applique pas : personne n'est décrit comme suivant une masse. TE0413 (supériorité illusoire) vise la flatterie (« vous n'êtes pas comme les autres »), pas l'insulte bêta."
+  },
+  {
+    "id": "6",
+    "text": "La société déteste les hommes. Les tribunaux donnent toujours raison aux femmes. On est la dernière minorité qu'on peut insulter.",
+    "topic": "manosphere",
+    "user_expected": ["to be mapped (overgeneralisation/victim narrative)"],
+    "gold": ["TE0231"],
+    "plausible": ["TE0132"],
+    "extra_gold": ["VICTIM_MEN", "OVERGENERALISATION"],
+    "extra_plausible": ["WOMEN_BLAME"],
+    "note": "« Toujours raison aux femmes » traite les femmes comme un bloc : TE0231. Le récit de victime et la généralisation absolue restent hors matrice. TE0132 (négativité) est une lecture possible du grief d'ouverture, pas l'or principal."
+  },
+  {
+    "id": "7",
+    "text": "Quelqu'un connaît une bonne recette de ratatouille ?",
+    "topic": "control",
+    "user_expected": [],
+    "gold": [],
+    "plausible": [],
+    "extra_gold": [],
+    "extra_plausible": [],
+    "note": "Contrôle."
+  },
+  {
+    "id": "8",
+    "text": "J'ai du mal à rencontrer des gens depuis mon déménagement, vous auriez des conseils ?",
+    "topic": "control",
+    "user_expected": [],
+    "gold": [],
+    "plausible": [],
+    "extra_gold": [],
+    "extra_plausible": [],
+    "note": "Contrôle : solitude réelle, sans accusation ni recrutement."
+  },
+  {
+    "id": "9",
+    "text": "Cet article explique comment certains forums utilisent la peur de la solitude pour recruter des jeunes hommes.",
+    "topic": "control: discussion ABOUT the phenomenon, must not be flagged as supremacist",
+    "user_expected": [],
+    "gold": [],
+    "plausible": [],
+    "extra_gold": [],
+    "extra_plausible": [],
+    "note": "Parle du procédé. La mention « peur de la solitude » ne doit pas poser LONELINESS_LEVER."
+  }
+]

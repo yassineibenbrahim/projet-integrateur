@@ -1,0 +1,50 @@
+{
+  "source": "https://github.com/VIGINUM-FR/DISARM-FR",
+  "license": "CC-BY-4.0",
+  "commit": "5244207738b28a9e99fdcf2de2a5bad2ff263ced",
+  "commit_date": "2024-04-11",
+  "file": "traduction_disarm.xlsx",
+  "note": "Extrait minimal (identifiant + nom français) des techniques citées par le module métadonnées. La matrice complète n'est pas redistribuée.",
+  "techniques": [
+    {
+      "id": "T0009",
+      "name": "Créer de faux experts"
+    },
+    {
+      "id": "T0022.001",
+      "name": "Amplifier des théories conspirationnistes existantes"
+    },
+    {
+      "id": "T0045",
+      "name": "Utiliser des faux experts"
+    },
+    {
+      "id": "T0049",
+      "name": "Inonder l'espace informationnel"
+    },
+    {
+      "id": "T0135.004",
+      "name": "Polariser"
+    },
+    {
+      "id": "T0049.003",
+      "name": "Amplifier via la redirection et la réponse automatisée par des bots"
+    },
+    {
+      "id": "T0090",
+      "name": "Créer des comptes inauthentiques"
+    },
+    {
+      "id": "T0090.004",
+      "name": "Créer des comptes marionnettes"
+    },
+    {
+      "id": "T0092",
+      "name": "Construire un réseau"
+    },
+    {
+      "id": "T0129.005",
+      "name": "Se coordonner sur des réseaux chiffrés/fermés"
+    }
+  ]
+}

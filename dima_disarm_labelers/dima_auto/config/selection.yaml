@@ -1,0 +1,33 @@
+# Sélection configurable. Les noms ne sont pas recopiés ici :
+# ils sont lus dans vendor/dima/data (snapshot Navigator).
+# Une technique absente de ce fichier n'est pas cherchée.
+
+techniques:
+  - id: TE0424
+    why: "Recrutement par une offre rare ou sur le point de se fermer (Cialdini, réactance, aversion à la perte)."
+  - id: TE0414
+    why: "Peur de rater le mouvement (FOMO), distincte d'un simple compte à rebours de places."
+  - id: TE0422
+    why: "Un titre, un expert ou « la science » sert à clore la discussion."
+  - id: TE0423
+    why: "Une popularité ou un comportement de masse est invoqué pour faire suivre."
+  - id: TE0251
+    why: "Une opinion est présentée comme déjà partagée par tout le monde."
+  - id: TE0211
+    why: "Deux événements sont reliés (MeToo et divorces, etc.) sans lien établi."
+  - id: TE0212
+    why: "Un témoignage ou un cas personnel tient lieu de preuve."
+  - id: TE0222
+    why: "Le message invite à ne garder que ce qui confirme le récit déjà cru."
+  - id: TE0314
+    why: "Formules de suggestion explicites. L'entrée de la matrice est vide : les règles restent étroites."
+  - id: TE0321
+    why: "Un trait fixe est collé à un groupe (femmes, alphas, bêta)."
+  - id: TE0231
+    why: "Un hors-groupe, souvent « les femmes », est traité comme un bloc homogène."
+  - id: TE0241
+    why: "Le rapport femmes/hommes est présenté comme une somme nulle."
+  - id: TE0132
+    why: "Un grief négatif est mis en avant pour capter l'attention."
+  - id: TE0413
+    why: "Le lecteur est flatté comme plus lucide que la moyenne. Les exemples officiels ne couvrent pas le lexique « pilule rouge »."

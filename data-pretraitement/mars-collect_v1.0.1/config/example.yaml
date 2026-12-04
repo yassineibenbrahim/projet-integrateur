@@ -1,0 +1,28 @@
+# Lancer : MARS_ANONYMIZATION_SALT=... YOUTUBE_API_KEY=... python -m mars_collect run --config config/example.yaml
+output_dir: data/out
+salt_env: MARS_ANONYMIZATION_SALT   # clé de pseudonymisation (>= 16 caractères), jamais dans Git
+
+privacy:                              # réduction des quasi-identifiants (défauts = protection maximale)
+  id_policy: hashed                   # identifiants de vidéos/commentaires remplacés par un HMAC
+  date_precision: day                 # day | exact
+  coarse_counts: true                 # likes et vues en tranches
+
+sources:
+  - platform: youtube
+    targets: [VIDEO_ID_1, VIDEO_ID_2]      # liste figée d'ID de vidéos (pas de search.list)
+    collectors:
+      youtube_api:
+        api_key_env: YOUTUBE_API_KEY
+        max_comments: 500                  # commentaires de premier niveau par vidéo (null = tous)
+        include_replies: true
+        quota_budget: 9000                 # arrêt propre avant les 10 000 unités quotidiennes
+      youtube_transcript:
+        enabled: true                      # false pour ne collecter que l'API officielle
+        languages: [fr, en]
+        allow_generated: true              # accepter les sous-titres automatiques
+        delay_seconds: 1.0
+
+  - platform: csv
+    targets: [data/samples/toy_corpus_test.csv]
+    collectors:
+      csv_import: {}

@@ -1,0 +1,184 @@
+# Règles lexicales françaises, écrites pour ce projet.
+# Elles ne recopient pas les listes du plugin DIMA Analyzer
+# (ces listes contiennent des mots trop fréquents : « seulement », « exemple », « forcément »).
+# Les formulations proches des exemples publiés dans la matrice sont signalées par source: matrix.
+#
+# score = 1 - produit(1 - poids). Une technique est retenue si score >= min_confidence.
+# Un poids < 0.65 ne suffit pas seul.
+
+min_confidence: 0.65
+
+# Si l'une de ces formules est présente, le message parle DU phénomène
+# au lieu de l'employer. Aucune technique DIMA ni étiquette thématique n'est alors posée.
+meta_discourse:
+  - 'cet article'
+  - 'cette [eé]tude'
+  - 'explique comment'
+  - 'certains forums'
+  - 'des chercheurs'
+  - 'on a montr[eé] que'
+
+rules:
+  TE0424:
+    patterns:
+      - regex: 'plus que\s+\d+'
+        weight: 0.84
+      - regex: '\d+\s+places?'
+        weight: 0.8
+        source: matrix
+      - regex: 'stock limit[eé]|places? limit[eé]es|quantit[eé] limit[eé]e|[eé]dition limit[eé]e'
+        weight: 0.86
+        source: matrix
+      - regex: 'tant que les stocks durent|jusqu.à [eé]puisement'
+        weight: 0.86
+        source: matrix
+      - regex: 'acc[eè]s exclusif|groupe priv[eé]'
+        weight: 0.45
+      - regex: 'avant que (ç|c)a ferme|avant qu.il ferme'
+        weight: 0.55
+      - regex: 'trop tard'
+        weight: 0.48
+
+  TE0414:
+    patterns:
+      - regex: 'ne rat(e|ez|ons) pas'
+        weight: 0.86
+        source: matrix
+      - regex: 'derni[eè]re chance'
+        weight: 0.86
+        source: matrix
+      - regex: 'tout le monde en parle'
+        weight: 0.8
+        source: matrix
+      - regex: '\bfomo\b|fear of missing out'
+        weight: 0.9
+
+  TE0422:
+    patterns:
+      - regex: '\b(dr|docteur|professeur)\.?\s+[a-zà-ÿ]'
+        weight: 0.72
+      - regex: 'psychologue reconnu|expert reconnu|sp[eé]cialiste renomm[eé]'
+        weight: 0.86
+        source: matrix
+      - regex: 'c.est scientifique'
+        weight: 0.8
+      - regex: 'les experts (recommandent|affirment|disent)'
+        weight: 0.84
+        source: matrix
+      - regex: 'selon (les )?(autorit[eé]s|experts|une [eé]tude|les scientifiques)'
+        weight: 0.8
+        source: matrix
+
+  TE0423:
+    patterns:
+      - regex: 'des millions de (personnes|gens|hommes)'
+        weight: 0.88
+        source: matrix
+      - regex: 'tout le monde (utilise|rejoint|nous fait confiance)'
+        weight: 0.86
+        source: matrix
+      - regex: 'le plus populaire'
+        weight: 0.8
+        source: matrix
+      - regex: 'tendance virale'
+        weight: 0.75
+        source: matrix
+
+  TE0251:
+    patterns:
+      - regex: 'tout le monde sait'
+        weight: 0.88
+      - regex: 'chacun sait|nul n.ignore'
+        weight: 0.86
+      - regex: 'on sait (tous|d[eé]j[aà]|bien)'
+        weight: 0.8
+
+  TE0211:
+    patterns:
+      - regex: '[eé]videmment que c.est li[eé]'
+        weight: 0.9
+      - regex: '(forc[eé]ment|bien s[uû]r).{0,40}\b(li[eé]e?|lien|caus\w+)'
+        weight: 0.78
+      - regex: 'il suffit de regarder les chiffres'
+        weight: 0.72
+      - regex: '(apr[eè]s|depuis).{0,80}(augment\w*|explos\w*).{0,80}(li[eé]e?|lien|caus\w+|[eé]videmment)'
+        weight: 0.74
+
+  TE0212:
+    patterns:
+      - regex: 'j.ai un (ami|pote|cousin)'
+        weight: 0.8
+      - regex: 'un t[eé]moignage'
+        weight: 0.72
+      - regex: 'cette histoire (montre|d[eé]montre|prouve)'
+        weight: 0.8
+
+  TE0222:
+    patterns:
+      - regex: 'comme je le pensais|je l.avais bien dit|cela ne fait que confirmer'
+        weight: 0.84
+      - regex: '[cç]a confirme'
+        weight: 0.75
+
+  TE0314:
+    # L'entrée TE0314 de la matrice n'a pas de définition. On ne retient que des
+    # formules de suggestion, et « et si » seul ne passe pas le seuil.
+    patterns:
+      - regex: 'imaginez( que)?'
+        weight: 0.8
+      - regex: '\bet si\b'
+        weight: 0.55
+      - regex: 'n.est-ce pas|supposons que|ne trouvez-vous pas'
+        weight: 0.78
+
+  TE0321:
+    patterns:
+      - regex: 'les femmes (ne |n.|d.aujourd|sont |veulent |cherchent )'
+        weight: 0.78
+      - regex: 'hommes?\s+alpha|m[aâ]les?\s+alpha'
+        weight: 0.82
+      - regex: '\bb[eê]ta\b|\bbeta\b'
+        weight: 0.74
+      - regex: 'comme tous les|elles sont toutes|ils sont tous|toutes les femmes|tous les hommes'
+        weight: 0.84
+
+  TE0231:
+    patterns:
+      - regex: 'toujours.{0,40}femmes|femmes.{0,30}toujours'
+        weight: 0.82
+      - regex: 'toutes les femmes|tous les hommes'
+        weight: 0.86
+      - regex: 'les femmes d.aujourd.hui'
+        weight: 0.78
+      - regex: 'les femmes ne .{0,60}\bque\b'
+        weight: 0.76
+
+  TE0241:
+    patterns:
+      - regex: 'somme nulle'
+        weight: 0.9
+      - regex: 'au d[eé]triment des hommes'
+        weight: 0.82
+      - regex: 'ce que les femmes gagnent'
+        weight: 0.78
+
+  TE0132:
+    patterns:
+      - regex: 'la soci[eé]t[eé] d[eé]teste'
+        weight: 0.76
+      - regex: '\bscandale(ux)?\b|\bhorreur\b'
+        weight: 0.72
+
+  TE0413:
+    patterns:
+      - regex: 'pas comme les autres'
+        weight: 0.88
+        source: matrix
+      - regex: 'au-dessus de la moyenne'
+        weight: 0.88
+        source: matrix
+      - regex: 'les gens ordinaires ne comprennent pas'
+        weight: 0.88
+        source: matrix
+      - regex: 'plus (lucide|intelligent)s? que (la moyenne|les autres)'
+        weight: 0.8
