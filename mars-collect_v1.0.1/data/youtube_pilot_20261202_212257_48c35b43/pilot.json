@@ -1,0 +1,26 @@
+{
+    "output_dir":  "data/youtube_pilot_20261202_212257_48c35b43",
+    "sources":  [
+                    {
+                        "platform":  "youtube",
+                        "collectors":  {
+                                           "youtube_api":  {
+                                                               "include_replies":  true,
+                                                               "quota_budget":  100,
+                                                               "max_comments":  20,
+                                                               "api_key_env":  "YOUTUBE_API_KEY"
+                                                           },
+                                           "youtube_transcript":  {
+                                                                      "allow_generated":  true,
+                                                                      "languages":  [
+                                                                                        "fr",
+                                                                                        "en"
+                                                                                    ]
+                                                                  }
+                                       },
+                        "targets":  [
+                                        "KqE9lcNaEmo"
+                                    ]
+                    }
+                ]
+}
