@@ -1,0 +1,53 @@
+{
+  "run_id": "20261202T203522Z",
+  "started_at": "2026-12-02T20:35:22.374907+00:00",
+  "duration_s": 2.102,
+  "documents_written": {
+    "post": 1,
+    "comment": 20,
+    "reply": 1,
+    "transcript": 1
+  },
+  "quota_used": {
+    "youtube_api": 2,
+    "youtube_transcript": 0
+  },
+  "coverage": {
+    "youtube_api:ok": 1,
+    "youtube_transcript:ok": 1
+  },
+  "targets": [
+    {
+      "platform": "youtube",
+      "target": "mdGogMnlCiw",
+      "collector": "youtube_api",
+      "status": "ok",
+      "detail": "20 commentaires (limite max_comments atteinte)",
+      "errors": [],
+      "written": {
+        "post": 1,
+        "comment": 20,
+        "reply": 1
+      },
+      "duplicates": 0,
+      "rejected": 0,
+      "skipped_empty": 0,
+      "seconds": 0.286
+    },
+    {
+      "platform": "youtube",
+      "target": "mdGogMnlCiw",
+      "collector": "youtube_transcript",
+      "status": "ok",
+      "detail": "sous-titres automatique (en)",
+      "errors": [],
+      "written": {
+        "transcript": 1
+      },
+      "duplicates": 0,
+      "rejected": 0,
+      "skipped_empty": 0,
+      "seconds": 1.392
+    }
+  ]
+}

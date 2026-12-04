@@ -1,0 +1,6 @@
+output_dir: data\out_test
+sources:
+  - platform: csv
+    targets: [data\samples\toy_corpus_test.csv]
+    collectors:
+      csv_import: {}
