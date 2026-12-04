@@ -1,0 +1,20 @@
+[
+  {
+    "id": "a",
+    "author": "u1",
+    "timestamp": "2026-01-01T00:00:00+00:00",
+    "text": "Même phrase recopiée trois fois pour tester un indice de répétition, sans rien prouver sur des bots."
+  },
+  {
+    "id": "b",
+    "author": "u2",
+    "timestamp": "2026-01-01T00:00:20+00:00",
+    "text": "Même phrase recopiée trois fois pour tester un indice de répétition, sans rien prouver sur des bots."
+  },
+  {
+    "id": "c",
+    "author": "u3",
+    "timestamp": "2026-01-01T00:00:40+00:00",
+    "text": "Même phrase recopiée trois fois pour tester un indice de répétition, sans rien prouver sur des bots."
+  }
+]

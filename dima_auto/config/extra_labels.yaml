@@ -1,0 +1,73 @@
+# Étiquettes hors DIMA. Elles ne vont pas dans le JSON Navigator.
+# Elles nomment des pans de rhétorique masculiniste que la matrice ne décrit pas,
+# ou qu'elle ne décrit pas avec ce lexique.
+
+labels:
+  - id: HIER_ALPHA_BETA
+    name: "Hiérarchie alpha/bêta"
+    why: "Classement des hommes en alpha et bêta. DIMA n'a pas de technique pour cette hiérarchie."
+    patterns:
+      - regex: '\balpha\b'
+        weight: 0.7
+      - regex: '\bb[eê]ta\b|\bbeta\b'
+        weight: 0.8
+      - regex: 'm[aâ]le alpha|homme alpha|hommes alpha'
+        weight: 0.9
+
+  - id: AWAKENING_CUE
+    name: "Injonction d'éveil"
+    why: "« Pilule rouge », « réveille-toi », « ouvre les yeux » : formule d'initiation absente des exemples DIMA."
+    patterns:
+      - regex: 'pilule rouge|red pill|black pill'
+        weight: 0.9
+      - regex: 'r[eé]veille-toi|r[eé]veillez-vous'
+        weight: 0.72
+      - regex: 'ouvre les yeux|ouvrez les yeux'
+        weight: 0.72
+
+  - id: SHAME_FAULT
+    name: "Honte et faute individuelle"
+    why: "La solitude ou l'échec est renvoyé à la faute du lecteur. Pas d'équivalent DIMA."
+    patterns:
+      - regex: 'c.est ta faute|c.est votre faute'
+        weight: 0.9
+      - regex: 'si tu es seul'
+        weight: 0.74
+
+  - id: LONELINESS_LEVER
+    name: "Solitude comme levier"
+    why: "La solitude est nommée pour accrocher. DIMA ne la relie à aucune technique."
+    patterns:
+      - regex: 'peur de la solitude'
+        weight: 0.85
+      - regex: 'si tu es seul'
+        weight: 0.7
+
+  - id: VICTIM_MEN
+    name: "Récit de victime masculine"
+    why: "Le groupe des hommes est présenté comme haï ou comme dernière minorité insultable."
+    patterns:
+      - regex: 'la soci[eé]t[eé] d[eé]teste les hommes'
+        weight: 0.9
+      - regex: 'derni[eè]re minorit[eé]'
+        weight: 0.85
+      - regex: '\bmisandrie\b'
+        weight: 0.85
+
+  - id: WOMEN_BLAME
+    name: "Blâme du groupe « femmes »"
+    why: "Un défaut ou un privilège est attribué aux femmes en bloc. Recoupe TE0321/TE0231 sans s'y substituer."
+    patterns:
+      - regex: 'les femmes (ne |n.|d.aujourd|sont )'
+        weight: 0.8
+      - regex: 'raison aux femmes'
+        weight: 0.72
+
+  - id: OVERGENERALISATION
+    name: "Généralisation absolue"
+    why: "« Toujours / jamais » appliqué à un groupe. DIMA ne nomme pas ce procédé."
+    patterns:
+      - regex: '\btoujours\b.{0,50}(femmes|hommes|raison|obtien)'
+        weight: 0.75
+      - regex: '(alpha|femmes|hommes).{0,40}\btoujours\b'
+        weight: 0.75
