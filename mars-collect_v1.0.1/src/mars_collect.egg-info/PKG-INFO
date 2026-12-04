@@ -1,0 +1,13 @@
+Metadata-Version: 2.4
+Name: mars-collect
+Version: 0.1.0
+Summary: MARS Axe 1 : couche de collecte et de formatage (schéma commun, pseudonymisation, JSONL)
+Requires-Python: >=3.10
+Requires-Dist: pydantic>=2.6
+Requires-Dist: httpx>=0.27
+Requires-Dist: pyyaml>=6
+Provides-Extra: transcripts
+Requires-Dist: youtube-transcript-api>=1.0; extra == "transcripts"
+Provides-Extra: dev
+Requires-Dist: pytest>=8; extra == "dev"
+Requires-Dist: ruff>=0.7; extra == "dev"

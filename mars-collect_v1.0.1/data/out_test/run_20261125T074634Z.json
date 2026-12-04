@@ -1,0 +1,43 @@
+{
+  "run_id": "20261125T074634Z",
+  "started_at": "2026-11-25T07:46:34.500493+00:00",
+  "duration_s": 0.187,
+  "documents_written": {
+    "post": 1,
+    "comment": 15,
+    "reply": 1,
+    "transcript": 1
+  },
+  "quota_used": {
+    "csv_import": 0
+  },
+  "coverage": {
+    "csv_import:invalid_rows": 1
+  },
+  "targets": [
+    {
+      "platform": "csv",
+      "target": "data\\samples\\toy_corpus_test.csv",
+      "collector": "csv_import",
+      "status": "invalid_rows",
+      "detail": "19 lignes acceptées, 5 rejetées",
+      "errors": [
+        "ligne 7: texte vide",
+        "ligne 8: texte vide",
+        "ligne 15: date invalide ('pas-une-date')",
+        "ligne 16: type invalide ('tweet')",
+        "ligne 17: id manquant"
+      ],
+      "written": {
+        "post": 1,
+        "comment": 15,
+        "reply": 1,
+        "transcript": 1
+      },
+      "duplicates": 1,
+      "rejected": 0,
+      "skipped_empty": 0,
+      "seconds": 0.026
+    }
+  ]
+}
