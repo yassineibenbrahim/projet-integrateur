@@ -1,0 +1,15 @@
+name: Test du runner MARS
+
+on: workflow_dispatch
+
+permissions: {}
+
+jobs:
+  test-runner:
+    runs-on: [self-hosted, mars-deploy]
+    timeout-minutes: 2
+    steps:
+      - name: Vérifier la VM
+        run: |
+          hostname
+          test "$(hostname)" = "mars-ops-01"
