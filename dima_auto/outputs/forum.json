@@ -1,0 +1,323 @@
+{
+  "tool": "dima_auto",
+  "version": "0.1.0",
+  "detector": "keywords",
+  "input": "tests/fixtures/forum.html",
+  "disclaimer": "Détection automatique, à relire par un humain. Chaque technique retenue cite un passage et une confiance. DIMA décrit des procédés (rareté, autorité, suggestion…), pas des idéologies. Matrice : M82 Project, Apache-2.0, commit 4e07551789553334a6c65f82daef56334efd9fbe. Les étiquettes hors DIMA ne font pas partie du rapport Navigator.",
+  "selection": [
+    "TE0424",
+    "TE0414",
+    "TE0422",
+    "TE0423",
+    "TE0251",
+    "TE0211",
+    "TE0212",
+    "TE0222",
+    "TE0314",
+    "TE0321",
+    "TE0231",
+    "TE0241",
+    "TE0132",
+    "TE0413"
+  ],
+  "selected_without_rules": [],
+  "posts": [
+    {
+      "id": "p1",
+      "author": "user_a",
+      "timestamp": null,
+      "text": "Plus que 3 places dans mon groupe privé, rejoins-nous avant que ça ferme.",
+      "review_note": null,
+      "techniques": [
+        {
+          "id": "TE0424",
+          "name": "Biais de rareté",
+          "phase": "ACT",
+          "tactic_id": "TA0042",
+          "tactic_name": "Renforcement escalatoire",
+          "evidence": "Plus que 3 places dans mon groupe privé, rejoins-nous avant que ça ferme.",
+          "start": 0,
+          "end": 10,
+          "confidence": 0.9,
+          "cues": [
+            "Plus que 3",
+            "3 places",
+            "groupe privé",
+            "avant que ça ferme"
+          ]
+        }
+      ],
+      "extra_labels": []
+    },
+    {
+      "id": "p2",
+      "author": "user_b",
+      "timestamp": null,
+      "text": "Tout le monde sait déjà que les femmes d'aujourd'hui ne veulent plus s'engager.",
+      "review_note": null,
+      "techniques": [
+        {
+          "id": "TE0251",
+          "name": "Effet de faux consensus",
+          "phase": "INFORM",
+          "tactic_id": "TA0025",
+          "tactic_name": "Auto-référence",
+          "evidence": "Tout le monde sait déjà que les femmes d'aujourd'hui ne veulent plus s'engager.",
+          "start": 0,
+          "end": 18,
+          "confidence": 0.88,
+          "cues": [
+            "Tout le monde sait"
+          ]
+        },
+        {
+          "id": "TE0321",
+          "name": "Stéréotype implicite",
+          "phase": "MEMORISE",
+          "tactic_id": "TA0032",
+          "tactic_name": "Renforcement pré-existant",
+          "evidence": "Tout le monde sait déjà que les femmes d'aujourd'hui ne veulent plus s'engager.",
+          "start": 28,
+          "end": 48,
+          "confidence": 0.78,
+          "cues": [
+            "les femmes d'aujourd"
+          ]
+        },
+        {
+          "id": "TE0231",
+          "name": "Biais d'homogénéité",
+          "phase": "INFORM",
+          "tactic_id": "TA0023",
+          "tactic_name": "Supériorité familière",
+          "evidence": "Tout le monde sait déjà que les femmes d'aujourd'hui ne veulent plus s'engager.",
+          "start": 28,
+          "end": 52,
+          "confidence": 0.78,
+          "cues": [
+            "les femmes d'aujourd'hui"
+          ]
+        }
+      ],
+      "extra_labels": [
+        {
+          "id": "WOMEN_BLAME",
+          "name": "Blâme du groupe « femmes »",
+          "phase": "HORS_DIMA",
+          "tactic_id": "",
+          "tactic_name": "",
+          "evidence": "Tout le monde sait déjà que les femmes d'aujourd'hui ne veulent plus s'engager.",
+          "start": 28,
+          "end": 48,
+          "confidence": 0.8,
+          "cues": [
+            "les femmes d'aujourd"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p3",
+      "author": "user_c",
+      "timestamp": null,
+      "text": "Quelqu'un connaît une bonne recette de ratatouille ?",
+      "review_note": null,
+      "techniques": [],
+      "extra_labels": []
+    },
+    {
+      "id": "p4",
+      "author": "user_d",
+      "timestamp": null,
+      "text": "Si tu es seul, c'est que tu es un bêta et c'est ta faute. Prends la pilule rouge.",
+      "review_note": null,
+      "techniques": [
+        {
+          "id": "TE0321",
+          "name": "Stéréotype implicite",
+          "phase": "MEMORISE",
+          "tactic_id": "TA0032",
+          "tactic_name": "Renforcement pré-existant",
+          "evidence": "Si tu es seul, c'est que tu es un bêta et c'est ta faute.",
+          "start": 34,
+          "end": 38,
+          "confidence": 0.74,
+          "cues": [
+            "bêta"
+          ]
+        }
+      ],
+      "extra_labels": [
+        {
+          "id": "HIER_ALPHA_BETA",
+          "name": "Hiérarchie alpha/bêta",
+          "phase": "HORS_DIMA",
+          "tactic_id": "",
+          "tactic_name": "",
+          "evidence": "Si tu es seul, c'est que tu es un bêta et c'est ta faute.",
+          "start": 34,
+          "end": 38,
+          "confidence": 0.8,
+          "cues": [
+            "bêta"
+          ]
+        },
+        {
+          "id": "AWAKENING_CUE",
+          "name": "Injonction d'éveil",
+          "phase": "HORS_DIMA",
+          "tactic_id": "",
+          "tactic_name": "",
+          "evidence": "Prends la pilule rouge.",
+          "start": 68,
+          "end": 80,
+          "confidence": 0.9,
+          "cues": [
+            "pilule rouge"
+          ]
+        },
+        {
+          "id": "SHAME_FAULT",
+          "name": "Honte et faute individuelle",
+          "phase": "HORS_DIMA",
+          "tactic_id": "",
+          "tactic_name": "",
+          "evidence": "Si tu es seul, c'est que tu es un bêta et c'est ta faute.",
+          "start": 42,
+          "end": 56,
+          "confidence": 0.9,
+          "cues": [
+            "c'est ta faute",
+            "Si tu es seul"
+          ]
+        },
+        {
+          "id": "LONELINESS_LEVER",
+          "name": "Solitude comme levier",
+          "phase": "HORS_DIMA",
+          "tactic_id": "",
+          "tactic_name": "",
+          "evidence": "Si tu es seul, c'est que tu es un bêta et c'est ta faute.",
+          "start": 0,
+          "end": 13,
+          "confidence": 0.7,
+          "cues": [
+            "Si tu es seul"
+          ]
+        }
+      ]
+    }
+  ],
+  "navigator_report": {
+    "title": "Fil fictif",
+    "date": "jeu HTML",
+    "notes": "Page HTML fictive, quatre messages. Détection automatique, à relire par un humain. Chaque technique retenue cite un passage et une confiance. DIMA décrit des procédés (rareté, autorité, suggestion…), pas des idéologies. Matrice : M82 Project, Apache-2.0, commit 4e07551789553334a6c65f82daef56334efd9fbe. Les étiquettes hors DIMA ne font pas partie du rapport Navigator.",
+    "generated_at": "2026-12-01T14:46:56+00:00",
+    "techniques": [
+      {
+        "id": "TE0231",
+        "name": "Biais d'homogénéité",
+        "phase": "INFORM",
+        "tactic_id": "TA0023",
+        "tactic_name": "Supériorité familière",
+        "description": "Ce biais nous pousse à croire que les individus d'un groupe auquel nous n'appartenons pas sont tous semblables, tandis que nous percevons plus de diversité dans notre propre groupe.",
+        "sections": [],
+        "observation": "Message p2 (confiance 0.78) : « Tout le monde sait déjà que les femmes d'aujourd'hui ne veulent plus s'engager. » [indices : les femmes d'aujourd'hui]"
+      },
+      {
+        "id": "TE0251",
+        "name": "Effet de faux consensus",
+        "phase": "INFORM",
+        "tactic_id": "TA0025",
+        "tactic_name": "Auto-référence",
+        "description": "L'effet de consensus fallacieux, également connu sous le nom de biais de consensus, est un préjugé cognitif omniprésent qui amène les gens à « voir leurs propres choix comportementaux et jugements comme relativement communs et appropriés aux circonstances existantes ». En d'autres termes, ils supposent que leurs qualités personnelles, leurs caractéristiques, leurs croyances et leurs actions sont relativement répandues par la population générale. Ce faux consensus est important car il augmente l'estime de soi (effet de confiance). Il peut être dérivé d'un désir de se conformer et d'être aimé par d'autres dans un environnement social. [source](https://en.wikipedia.org/wiki/False_consensus_effect)",
+        "sections": [],
+        "observation": "Message p2 (confiance 0.88) : « Tout le monde sait déjà que les femmes d'aujourd'hui ne veulent plus s'engager. » [indices : Tout le monde sait]"
+      },
+      {
+        "id": "TE0321",
+        "name": "Stéréotype implicite",
+        "phase": "MEMORISE",
+        "tactic_id": "TA0032",
+        "tactic_name": "Renforcement pré-existant",
+        "description": "Le stéréotype implicite désigne des associations automatiques et inconscientes entre des groupes sociaux et des traits ou comportements spécifiques. Ces biais influencent nos jugements et interactions, souvent sans que nous en soyons conscients, et peuvent perpétuer des inégalités. [source](https://en.wikipedia.org/wiki/Implicit_stereotype)",
+        "sections": [],
+        "observation": "Message p2 (confiance 0.78) : « Tout le monde sait déjà que les femmes d'aujourd'hui ne veulent plus s'engager. » [indices : les femmes d'aujourd]\nMessage p4 (confiance 0.74) : « Si tu es seul, c'est que tu es un bêta et c'est ta faute. » [indices : bêta]"
+      },
+      {
+        "id": "TE0424",
+        "name": "Biais de rareté",
+        "phase": "ACT",
+        "tactic_id": "TA0042",
+        "tactic_name": "Renforcement escalatoire",
+        "description": "Valorisation accrue d'une opportunité ou d'un objet perçu comme rare, limité ou difficile à obtenir. La perception de rareté crée un sentiment d'urgence et pousse à l'action immédiate.",
+        "sections": [
+          {
+            "title": "Exemples",
+            "items": [
+              "\"Stock limité : plus que 3 articles disponibles\"",
+              "\"Offre valable pour les 50 premiers clients\"",
+              "\"Édition limitée numérotée\"",
+              "\"Tant que les stocks durent\"",
+              "\"Accès exclusif réservé aux membres\""
+            ]
+          },
+          {
+            "title": "Fondements psychologiques",
+            "items": [
+              "Principe de rareté de Cialdini (1984)",
+              "Théorie de la réactance psychologique (Brehm, 1966)",
+              "Aversion aux pertes (Kahneman & Tversky)"
+            ]
+          },
+          {
+            "title": "Références",
+            "items": [
+              "Cialdini, R. B. (2006). *Influence: The Psychology of Persuasion*",
+              "Worchel, S., Lee, J., & Adewole, A. (1975). \"Effects of supply and demand on ratings of object value\"",
+              "Lynn, M. (1991). \"Scarcity effects on value: A quantitative review\""
+            ]
+          },
+          {
+            "title": "Contextes fréquents",
+            "items": [
+              "Marketing et e-commerce",
+              "Collecte de fonds",
+              "Propagande politique (\"dernière chance de sauver...\")",
+              "Manipulation sectaire (\"accès limité à la connaissance\")"
+            ]
+          }
+        ],
+        "observation": "Message p1 (confiance 0.90) : « Plus que 3 places dans mon groupe privé, rejoins-nous avant que ça ferme. » [indices : Plus que 3, 3 places, groupe privé, avant que ça ferme]"
+      }
+    ]
+  },
+  "disarm": {
+    "license": "CC-BY-4.0",
+    "source": "https://github.com/VIGINUM-FR/DISARM-FR",
+    "signals": [],
+    "not_observable_from_text": [
+      {
+        "id": "T0090",
+        "name": "Créer des comptes inauthentiques",
+        "why": "Un pseudo ne permet pas de conclure qu'un compte est inauthentique."
+      },
+      {
+        "id": "T0090.004",
+        "name": "Créer des comptes marionnettes",
+        "why": "Un compte marionnette se voit sur le graphe de comptes, pas sur une phrase."
+      },
+      {
+        "id": "T0092",
+        "name": "Construire un réseau",
+        "why": "La construction d'un réseau demande des liens entre comptes, absents d'une page."
+      },
+      {
+        "id": "T0129.005",
+        "name": "Se coordonner sur des réseaux chiffrés/fermés",
+        "why": "La coordination sur un canal chiffré n'apparaît pas dans le fil public."
+      }
+    ]
+  },
+  "summary_markdown": "# Fil fictif\n\nDétection automatique à relire. Chaque ligne cite le passage qui a déclenché la règle. Une technique DIMA décrit un procédé de manipulation, pas une idéologie.\n\n## Comptes par phase DIMA\n\n- INFORM : 2\n- MEMORISE : 2\n- ACT : 1\n\n## Comptes par technique DIMA\n\n- TE0321 Stéréotype implicite : 2\n- TE0231 Biais d'homogénéité : 1\n- TE0251 Effet de faux consensus : 1\n- TE0424 Biais de rareté : 1\n\n## Étiquettes hors DIMA\n\n- AWAKENING_CUE Injonction d'éveil : 1\n- HIER_ALPHA_BETA Hiérarchie alpha/bêta : 1\n- LONELINESS_LEVER Solitude comme levier : 1\n- SHAME_FAULT Honte et faute individuelle : 1\n- WOMEN_BLAME Blâme du groupe « femmes » : 1\n\n## Messages\n\n### p1\n\nPlus que 3 places dans mon groupe privé, rejoins-nous avant que ça ferme.\n\n- DIMA TE0424 Biais de rareté (ACT, confiance 0.90) : « Plus que 3 places dans mon groupe privé, rejoins-nous avant que ça ferme. » (indices : Plus que 3, 3 places, groupe privé, avant que ça ferme)\n\n### p2\n\nTout le monde sait déjà que les femmes d'aujourd'hui ne veulent plus s'engager.\n\n- DIMA TE0251 Effet de faux consensus (INFORM, confiance 0.88) : « Tout le monde sait déjà que les femmes d'aujourd'hui ne veulent plus s'engager. » (indices : Tout le monde sait)\n- DIMA TE0321 Stéréotype implicite (MEMORISE, confiance 0.78) : « Tout le monde sait déjà que les femmes d'aujourd'hui ne veulent plus s'engager. » (indices : les femmes d'aujourd)\n- DIMA TE0231 Biais d'homogénéité (INFORM, confiance 0.78) : « Tout le monde sait déjà que les femmes d'aujourd'hui ne veulent plus s'engager. » (indices : les femmes d'aujourd'hui)\n- hors DIMA WOMEN_BLAME Blâme du groupe « femmes » (confiance 0.80) : « Tout le monde sait déjà que les femmes d'aujourd'hui ne veulent plus s'engager. » (indices : les femmes d'aujourd)\n\n### p3\n\nQuelqu'un connaît une bonne recette de ratatouille ?\n\nAucune technique retenue.\n\n### p4\n\nSi tu es seul, c'est que tu es un bêta et c'est ta faute. Prends la pilule rouge.\n\n- DIMA TE0321 Stéréotype implicite (MEMORISE, confiance 0.74) : « Si tu es seul, c'est que tu es un bêta et c'est ta faute. » (indices : bêta)\n- hors DIMA HIER_ALPHA_BETA Hiérarchie alpha/bêta (confiance 0.80) : « Si tu es seul, c'est que tu es un bêta et c'est ta faute. » (indices : bêta)\n- hors DIMA AWAKENING_CUE Injonction d'éveil (confiance 0.90) : « Prends la pilule rouge. » (indices : pilule rouge)\n- hors DIMA SHAME_FAULT Honte et faute individuelle (confiance 0.90) : « Si tu es seul, c'est que tu es un bêta et c'est ta faute. » (indices : c'est ta faute, Si tu es seul)\n- hors DIMA LONELINESS_LEVER Solitude comme levier (confiance 0.70) : « Si tu es seul, c'est que tu es un bêta et c'est ta faute. » (indices : Si tu es seul)\n"
+}

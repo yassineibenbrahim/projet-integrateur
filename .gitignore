@@ -18,6 +18,11 @@ __pycache__/
 .mypy_cache/
 .coverage
 
+# Analysis runtime outputs (keep raw mock corpus / scripts)
+analysis/outputs/*
+!analysis/outputs/.gitkeep
+analysis/**/.ipynb_checkpoints/
+
 # Node
 node_modules/
 dist/
