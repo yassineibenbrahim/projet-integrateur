@@ -1,0 +1,30 @@
+id,text,source,date,type,author,parent_id
+p1,Analyse du discours redpill : vidéo de test,youtube,2026-11-01,post,chaine_alpha,
+c1,Merci pour la vidéo 👍 écrivez-moi à jean.dupont@example.org,youtube,2026-11-01T10:00:00Z,comment,user_alice,p1
+c2,Il parle encore de redpill 💊 mais sans source,youtube,2026-11-01T10:05:00Z,comment,user_bob,p1
+c3,"@user_alice tu as raison, voir https://example.org/article?id=1",youtube,2026-11-01T10:07:00Z,reply,user_bob,c1
+c4,Appelez-moi au 06 12 34 56 78 pour en parler,youtube,2026-11-01T10:09:00Z,comment,user_carl,p1
+c5,,youtube,2026-11-01T10:10:00Z,comment,user_dan,p1
+c6,   ,youtube,2026-11-01T10:11:00Z,comment,user_dan,p1
+c7,Texte avec *astérisques* et **gras**,youtube,2026-11-01T10:12:00Z,comment,user_eve,p1
+c8,"Café, déjà vu, naïveté, Œuvre : accents ÉÀÇ",youtube,2026-11-01T10:13:00Z,comment,user_eve,p1
+c9,Guillemets « français » et ’apostrophe’ typographique,youtube,2026-11-01T10:14:00Z,comment,user_fay,p1
+c10,Premier exemplaire du doublon,youtube,2026-11-01T10:15:00Z,comment,user_gus,p1
+c10,Second exemplaire du doublon (même id),youtube,2026-11-01T10:16:00Z,comment,user_gus,p1
+c12,Pas de date ici,youtube,,comment,user_hal,p1
+c13,Date invalide,youtube,pas-une-date,comment,user_ivy,p1
+c14,Type inconnu,youtube,2026-11-01,tweet,user_jon,p1
+,Identifiant manquant,youtube,2026-11-01,comment,user_kim,p1
+c16,"Les gens qui dénoncent la manosphère ont raison, ce discours est absurde",youtube,2026-11-01T11:00:00Z,comment,user_lea,p1
+c17,💊🧱📈,youtube,2026-11-01T11:01:00Z,comment,user_max,p1
+c18,"Ligne 1
+Ligne 2
+
+
+
+Ligne 3",youtube,2026-11-01T11:02:00Z,comment,user_nia,p1
+c19,Citation : « il dit que c'est la pente »,youtube,2026-11-01T11:03:00Z,comment,user_oto,p1
+c20,Emoji composé 👩‍💻 conservé,youtube,2026-11-01T11:04:00Z,comment,user_pam,p1
+c21,@someone_else,youtube,2026-11-01T11:05:00Z,comment,user_qui,p1
+c22,"Même pseudo, casse différente",youtube,2026-11-01T11:06:00Z,comment,User_Alice,p1
+t1,"Bonjour à tous, aujourd'hui on parle d'un sujet de test.",youtube,2026-11-01,transcript,chaine_alpha,p1
