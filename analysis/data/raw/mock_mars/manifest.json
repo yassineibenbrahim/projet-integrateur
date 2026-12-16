@@ -1,0 +1,31 @@
+{
+  "schema_version": "1.0",
+  "compatible_with": "mars-collect Document v1.0",
+  "n_docs": 25,
+  "n_authors": 12,
+  "by_source": {
+    "youtube": 9,
+    "reddit": 6,
+    "telegram": 4,
+    "blog": 2,
+    "forum": 4
+  },
+  "by_type": {
+    "post": 5,
+    "transcript": 1,
+    "comment": 18,
+    "reply": 1
+  },
+  "by_gold_bucket": {
+    "manosphere": 15,
+    "control": 6,
+    "meta": 2,
+    "ambiguous": 2
+  },
+  "files": {
+    "corpus": "corpus.jsonl",
+    "gold": "gold.jsonl",
+    "flat_csv": "corpus_flat.csv"
+  },
+  "note": "Synthetic demo corpus. corpus.jsonl validates against mars_collect.schema.Document. gold.jsonl is a sidecar for evaluation only."
+}
