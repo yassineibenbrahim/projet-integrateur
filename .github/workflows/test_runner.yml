@@ -1,7 +1,6 @@
-ame: Test du runner MARS
+name: Test du runner MARS
 
-on:
-  workflow_dispatch:
+on: workflow_dispatch
 
 permissions: {}
 
